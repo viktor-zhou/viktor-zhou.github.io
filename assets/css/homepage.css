@@ -78,6 +78,7 @@
 
     /* Ensure anchored sections are not hidden behind the sticky top nav */
     #short-bio-heading,
+    #admissions-heading,
     #publications-heading,
     #services-heading {
       scroll-margin-top: 88px;
@@ -395,6 +396,16 @@
     .admissions-page {
       max-width: 900px;
       margin: 0 auto;
+    }
+
+    html[lang="en"] .admissions-page p {
+      text-align: justify;
+      text-justify: inter-word;
+    }
+
+    .admissions-subject-label {
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
     }
 
     .admissions-hero {
