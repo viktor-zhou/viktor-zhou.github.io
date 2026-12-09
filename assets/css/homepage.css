@@ -411,17 +411,8 @@
     }
 
     .admissions-hero {
-      padding: 42px 38px;
-      min-height: 440px;
+      padding: 32px 38px;
       background-color: #ffffff;
-      background-image: linear-gradient(90deg,
-          rgba(255, 255, 255, 0.94) 0%,
-          rgba(255, 255, 255, 0.72) 42%,
-          rgba(255, 255, 255, 0.14) 72%),
-        url("../../homepage_assets/adm_bg.jpg");
-      background-size: 100% auto;
-      background-position: center top;
-      background-repeat: no-repeat;
     }
 
     .admissions-hero .admissions-lead,
@@ -430,7 +421,7 @@
     }
 
     .admissions-hero .contact-note {
-      margin-top: 52px;
+      margin-top: 20px;
       background: rgba(255, 255, 255, 0.5);
     }
 
@@ -828,17 +819,11 @@
       }
 
       .admissions-hero {
-        padding: 30px 22px;
-        min-height: 360px;
-        background-image: linear-gradient(180deg,
-            rgba(255, 255, 255, 0.97) 0%,
-            rgba(255, 255, 255, 0.78) 48%,
-            rgba(255, 255, 255, 0.18) 100%),
-          url("../../homepage_assets/adm_bg.jpg");
+        padding: 24px 22px;
       }
 
       .admissions-hero .contact-note {
-        margin-top: 32px;
+        margin-top: 16px;
       }
 
       .admissions-detail {
