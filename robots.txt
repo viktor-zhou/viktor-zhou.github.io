@@ -1,0 +1,48 @@
+# Crawling and content-use policy for www.viktor-zhou.com
+# Public search indexing, linked citations and real-time retrieval are allowed,
+# except for Anthropic services. AI model training or fine-tuning is not authorized.
+# This does not authorize bulk reproduction or reuse for model training.
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no, use=reference
+Allow: /
+
+# Machine-readable AI training preference (IETF Internet-Draft).
+User-agent: __usage_ai-training
+Disallow: /
+
+# Search and user-requested retrieval.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Baiduspider
+User-agent: PetalBot
+User-agent: KimiBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Meta-WebIndexer
+User-agent: Applebot
+Allow: /
+
+# Anthropic: no training crawl, search indexing or user-directed retrieval.
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Claude-Agent
+User-agent: Claude-Web
+User-agent: anthropic-ai
+Disallow: /
+
+# AI training and training-use opt-out tokens.
+User-agent: GPTBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: cohere-ai
+User-agent: MistralAI-Training
+Disallow: /
+
+Sitemap: https://www.viktor-zhou.com/sitemap.xml
